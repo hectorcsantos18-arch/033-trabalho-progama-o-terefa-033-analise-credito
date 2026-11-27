@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\AnaliseCredito\bin\Debug\net10.0\AnaliseCredito.exe
+C:\Users\User\Downloads\AnaliseCredito\bin\Debug\net10.0\AnaliseCredito.deps.json
+C:\Users\User\Downloads\AnaliseCredito\bin\Debug\net10.0\AnaliseCredito.runtimeconfig.json
+C:\Users\User\Downloads\AnaliseCredito\bin\Debug\net10.0\AnaliseCredito.dll
+C:\Users\User\Downloads\AnaliseCredito\bin\Debug\net10.0\AnaliseCredito.pdb
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.AssemblyInfo.cs
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.dll
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\refint\AnaliseCredito.dll
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.pdb
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\AnaliseCredito.genruntimeconfig.cache
+C:\Users\User\Downloads\AnaliseCredito\obj\Debug\net10.0\ref\AnaliseCredito.dll
